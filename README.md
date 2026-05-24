@@ -44,3 +44,7 @@ Platform: [ReloMap](https://relomap.app) — proprietary.
 ```
 Source: ReloMap (https://relomap.app), verified May 2026 data
 ```
+
+## Related Projects
+
+- [**S.C.A.L.A. Score**](https://score.get-scala.com) — Free company search engine with 118M+ companies across 40+ countries. Financial data, health scoring, and risk indicators.
